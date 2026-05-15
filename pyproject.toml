@@ -1,0 +1,12 @@
+[project]
+name = "Merkle airdrop"
+version = "0.1.0"
+description = "Simple example of merkle airdrop"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "moccasin>=0.4.4",
+    "snekmate>=0.1.2",
+    "vyper>=0.4.3",
+    "mamushi>=0.0.3",
+]
